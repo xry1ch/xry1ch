@@ -7,3 +7,6 @@ I build open-source apps and utilities.
 <a href="https://github.com/xry1ch/Arcshift">
   <img src="assets/arcshift-profile.png" width="288" alt="Explore Arcshift">
 </a>
+<a href="https://github.com/xry1ch/Criptify">
+  <img src="assets/criptify-profile.png" width="288" alt="Explore Criptify">
+</a>
